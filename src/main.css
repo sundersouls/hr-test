@@ -1,0 +1,96 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --color-background: #ffffff;
+  --color-background-soft: #f8f8f8;
+  --color-background-mute: #f2f2f2;
+
+  --color-border: #e5e5e5;
+  --color-border-hover: #d0d0d0;
+
+  --color-heading: #1a1a1a;
+  --color-text: #2c2c2c;
+  --color-text-secondary: #888888;
+
+  --color-primary: #1677ff;
+}
+
+:root.dark {
+  --color-background: #141414;
+  --color-background-soft: #1d1d1d;
+  --color-background-mute: #242424;
+
+  --color-border: #303030;
+  --color-border-hover: #424242;
+
+  --color-heading: #ffffffd9;
+  --color-text: #ffffffa6;
+  --color-text-secondary: #ffffff6b;
+
+  --color-primary: #1677ff;
+}
+
+html {
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family:
+    Inter,
+    -apple-system,
+    BlinkMacSystemFont,
+    'Segoe UI',
+    Roboto,
+    Oxygen,
+    sans-serif;
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--color-text);
+  background: var(--color-background);
+  min-height: 100vh;
+  overflow-x: hidden;
+  transition:
+    background-color 0.2s,
+    color 0.2s;
+}
+
+a {
+  color: var(--color-primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#app {
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* Improve mobile input caret visibility (especially in dark theme) */
+input,
+textarea,
+.ant-input,
+.ant-input input,
+.ant-input-affix-wrapper input {
+  caret-color: var(--color-primary);
+  color: var(--color-text);
+}
+
+/* iOS tap highlight and zoom quirks */
+* {
+  -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+}
+input,
+textarea,
+select {
+  font-size: 16px; /* avoid iOS zoom on focus, keeps caret stable */
+}
